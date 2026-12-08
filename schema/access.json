@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pfsense",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "required": true,
+        "inputType": "url",
+        "labelKey": "plugin.pfsense.access.serverUrl"
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "required": true,
+        "secret": true,
+        "labelKey": "plugin.pfsense.access.apiKey"
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "required": false,
+        "labelKey": "plugin.pfsense.access.allowInsecureConnections"
+      }
+    ]
+  }
+}

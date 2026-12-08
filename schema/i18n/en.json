@@ -1,0 +1,10 @@
+{
+  "plugin.pfsense.name": "pfSense",
+  "plugin.pfsense.description": "Deploy a certificate to pfSense using pfREST.",
+  "plugin.pfsense.access.serverUrl": "Server URL",
+  "plugin.pfsense.access.apiKey": "API key",
+  "plugin.pfsense.access.allowInsecureConnections": "Skip TLS certificate verification",
+  "plugin.pfsense.deploy.certificateName": "Certificate description (defaults to the certificate domain)",
+  "plugin.pfsense.deploy.assignWebGUI": "Assign certificate to the WebGUI",
+  "plugin.pfsense.deploy.assignUnbound": "Assign certificate to Unbound DNS over TLS"
+}
