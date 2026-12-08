@@ -1,0 +1,66 @@
+{
+  "provider_type": "pfsense",
+  "repository": "certimate-go/plugin-provider-pfsense-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "116a8fed762ec87534b7104d50252f172c3e5711",
+  "build_run_id": "48040091533",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5831931,
+      "sha256": "b6935ec6b0287af3f2d6db5149eacc4b42f3293ea902287c23d51007e51341a7"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5500474,
+      "sha256": "7e12131dde4da37c1b675271488f76c9b903f53251c9d6f01448425ec308ef5a"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5796880,
+      "sha256": "29f781e6480478cd57b6e907d9f3e6e0f7fe9761babb0a9f679285684a5ac5aa"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5506703,
+      "sha256": "133aedfff1d0fb3672b008ed7700c46237c8a9527fe90abbdc7b28ae98e94e2a"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5240515,
+      "sha256": "12a8df9c5f90584ed2aa0f0fea65dacacdfcd3c3429cb5d02a0accd665c844e3"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5603118,
+      "sha256": "0b7eecff813e3c271852e31b830a06a55f62605a56f97fa1e8407f8ccd778482"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 5941343,
+      "sha256": "0fdd60d81b6cd0d300d44ea34725b2c083e5d6a767465057f9ccedc20a8d4ef7"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5348270,
+      "sha256": "76b824930fbeb1dab68427d25138d8197a4dd595840451b9369bb5ae048c92e7"
+    }
+  ]
+}
