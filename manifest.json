@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "pfsense",
+  "binary": "pfsense.exe",
+  "capability": "deploy",
+  "category": "other",
+  "description": "Deploy a certificate to pfSense using pfREST.",
+  "display_name_key": "plugin.pfsense.name",
+  "icon": "logo.png",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "pfsense",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

@@ -1,0 +1,10 @@
+{
+  "plugin.pfsense.name": "pfSense",
+  "plugin.pfsense.description": "通过 pfREST 将证书部署到 pfSense。",
+  "plugin.pfsense.access.serverUrl": "服务器 URL",
+  "plugin.pfsense.access.apiKey": "API 密钥",
+  "plugin.pfsense.access.allowInsecureConnections": "跳过 TLS 证书验证",
+  "plugin.pfsense.deploy.certificateName": "证书描述（默认使用证书域名）",
+  "plugin.pfsense.deploy.assignWebGUI": "为 WebGUI 分配证书",
+  "plugin.pfsense.deploy.assignUnbound": "为 Unbound DNS over TLS 分配证书"
+}

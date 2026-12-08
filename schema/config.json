@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pfsense",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "certificateName",
+        "valueType": "text",
+        "required": false,
+        "labelKey": "plugin.pfsense.deploy.certificateName"
+      },
+      {
+        "name": "assignWebGUI",
+        "valueType": "switch",
+        "required": false,
+        "default": true,
+        "labelKey": "plugin.pfsense.deploy.assignWebGUI"
+      },
+      {
+        "name": "assignUnbound",
+        "valueType": "switch",
+        "required": false,
+        "default": false,
+        "labelKey": "plugin.pfsense.deploy.assignUnbound"
+      }
+    ]
+  }
+}
